@@ -16,8 +16,8 @@
   <link rel="icon" href="icon.png" type="image/png">
   <link rel="stylesheet" href="style.css">
   <title>MacroInterval — Mouse &amp; Keyboard Macro Recorder for Mac</title>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MacroInterval","operatingSystem":"macOS","applicationCategory":"UtilitiesApplication","applicationSubCategory":"Macro recorder","softwareVersion":"2.0.1","description":"Native macOS mouse and keyboard macro recorder with original-timing playback.","url":"https://wearetheartmakers.github.io/macrointerval/","publisher":{"@type":"Organization","name":"We Are The Art Makers","url":"https://wearetheartmakers.com/"}}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"MacroInterval for Mac — Install, record, and unlock","description":"A narrated guide to downloading the macOS demo, recording a macro, paying on Base, and activating the full edition.","thumbnailUrl":"https://wearetheartmakers.github.io/macrointerval/guide-poster.jpg","contentUrl":"https://wearetheartmakers.github.io/macrointerval/macrointerval-guide.mp4","uploadDate":"2026-12-08","duration":"PT2M23S","inLanguage":"en"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MacroInterval","operatingSystem":"macOS","applicationCategory":"UtilitiesApplication","applicationSubCategory":"Macro recorder","softwareVersion":"2.0.2","description":"Native macOS mouse and keyboard macro recorder with original-timing playback.","url":"https://wearetheartmakers.github.io/macrointerval/","publisher":{"@type":"Organization","name":"We Are The Art Makers","url":"https://wearetheartmakers.com/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"MacroInterval for Mac — Install, record, and unlock","description":"A narrated guide to downloading the macOS demo, recording a macro, choosing a crypto payment network, and activating the full edition.","thumbnailUrl":"https://wearetheartmakers.github.io/macrointerval/guide-poster.jpg","contentUrl":"https://wearetheartmakers.github.io/macrointerval/macrointerval-guide.mp4","uploadDate":"2026-12-08","duration":"PT3M","inLanguage":"en"}</script>
 </head>
 <body>
   <header class="wrap nav">
@@ -47,7 +47,7 @@
     <section id="tour" class="wrap tour" aria-labelledby="tour-title">
       <div class="section-heading">
         <h2 id="tour-title">Install, record, and unlock.</h2>
-        <p>A narrated, two-minute guide with real app and checkout screens. English and Turkish captions are available. The payment confirmation shown in the guide is a rehearsal.</p>
+        <p>A narrated three-minute guide with real app and checkout screens. English and Turkish captions are available. The payment confirmation shown in the guide is a rehearsal.</p>
       </div>
       <video class="tour-player" controls playsinline preload="none" poster="guide-poster.jpg" width="1280" height="720" aria-labelledby="tour-title">
         <source src="macrointerval-guide.mp4" type="video/mp4">
@@ -74,13 +74,13 @@
         </article>
         <article class="edition edition-full">
           <h3>Full</h3>
-          <p class="edition-price">1 USDC <small>on Base · one-time</small></p>
+          <p class="edition-price">$1 USD <small>crypto equivalent · one-time</small></p>
           <ul>
             <li>Record beyond 60 seconds</li>
             <li>Choose higher repeat counts</li>
             <li>Run continuous loops with a delay between passes</li>
           </ul>
-          <p class="edition-detail">A license is issued automatically after the Base transaction is finalized. Your wallet adds the network fee.</p>
+          <p class="edition-detail">Choose a supported coin on Base, BNB Smart Chain, Polygon, Avalanche, Monad, Arbitrum, Optimism, or Ethereum. The license is issued after your network finalizes the payment.</p>
         </article>
       </div>
     </section>
@@ -89,12 +89,13 @@
         <h2 id="setup-title">From download to activation.</h2>
       </div>
       <ol class="steps">
-        <li><h3>Download the app ZIP</h3><p>Under Assets on the <a href="https://github.com/WeAreTheArtMakers/macrointerval/releases/tag/v2.0.1-preview">2.0.1 release</a>, download <strong>MacroInterval-2.0.1-macOS-preview.zip</strong>. The <strong>.sha256</strong> file is the checksum. GitHub’s source archives contain the website files.</p></li>
-        <li><h3>Open the demo first</h3><p>Unzip, move MacroInterval to Applications, then open the app and its License panel. If macOS blocks the preview, check the download and follow <a href="https://support.apple.com/en-us/102445">Apple’s app-opening guidance</a>. If the app stays blocked, hold off on payment.</p></li>
-        <li><h3>Pay from your browser wallet</h3><p>Choose <strong>Buy License — 1 USDC…</strong> from the MacroInterval menu. Use the checkout’s wallet button to pay 1 native USDC on Base Mainnet. Keep enough ETH on Base to cover the network fee. The checkout binds the transaction to your installation ID.</p></li>
-        <li><h3>Activate on the same Mac</h3><p>Keep the Base transaction hash until payment is finalized. Click <strong>Open MacroInterval</strong> when prompted or paste the license code into the app’s License panel.</p></li>
+        <li><h3>Download the app ZIP</h3><p>Under Assets on the <a href="https://github.com/WeAreTheArtMakers/macrointerval/releases/tag/v2.0.2-preview">2.0.2 release</a>, download <strong>MacroInterval-2.0.2-macOS-preview.zip</strong>. The <strong>.sha256</strong> file is the checksum. GitHub’s source archives contain the website files.</p></li>
+        <li><h3>Open MacroInterval</h3><p>Unzip and move MacroInterval to Applications. If macOS blocks the verified preview, drag MacroInterval.app onto Sentinel’s <strong>Unquarantine</strong> area and open it from Applications. Sentinel supports macOS 13 and later. <a href="https://github.com/alienator88/Sentinel">Download Sentinel</a>.</p></li>
+        <li><h3>Pay from your browser wallet</h3><p>Choose <strong>Buy License</strong> from the MacroInterval menu. Select a network and token to see the live 1 USD equivalent. Your wallet displays the network fee before confirming.</p></li>
+        <li><h3>Activate on the same Mac</h3><p>Keep your transaction hash until payment is finalized. Click <strong>Open MacroInterval</strong> when prompted or paste the license code into the app’s License panel.</p></li>
       </ol>
-      <details><summary>What if I close the checkout or the payment is still pending?</summary><p>Return to checkout, choose <strong>I already paid</strong>, and enter the original installation ID and Base transaction hash. Check again later if Base is still finalizing. Keep the original hash and avoid sending a second payment.</p></details>
+      <details><summary>What if I close the checkout or the payment is still pending?</summary><p>Return to checkout, choose <strong>I already paid</strong>, and enter the original network, installation ID, and transaction hash. Keep the hash and check again once the network finalizes the transaction.</p></details>
+      <details><summary>Why does Base ask for ETH?</summary><p>Base uses ETH held on Base to pay its own network fee, which includes a data fee for publishing to Ethereum. Your wallet shows the estimate for your selected network. <a href="https://docs.base.org/specifications/transactions/network-fees">Base network fees</a></p></details>
       <details><summary>Do transfers sent directly from my wallet unlock the app?</summary><p>Buy through the checkout button so the transfer includes your installation ID. A direct wallet transfer or donation cannot be claimed as a license.</p></details>
       <details><summary>What if recording or playback is blocked?</summary><p>Open <strong>Permissions</strong> in MacroInterval. macOS uses Input Monitoring for recording and Accessibility for playback. Grant the permission for the feature you want to use, then reopen the app if macOS asks.</p></details>
     </section>
@@ -102,10 +103,10 @@
       <div>
         <h2>Try MacroInterval</h2>
         <p>Download the preview, open MacroInterval, and record a routine you often repeat.</p>
-        <p class="notice">This preview uses a local signature. macOS may block downloaded copies without Apple notarization. Open the app and check its License panel before purchasing.</p>
-        <p class="notice">Already running the demo? Choose <strong>Buy License — 1 USDC…</strong> from the MacroInterval menu or <a href="https://macrointerval-checkout.macrointerval-checkout.workers.dev/">visit the hosted checkout</a> with your installation ID.</p>
+        <p class="notice">The preview uses a local signature. The <a href="#setup">setup guide</a> covers first launch with Sentinel.</p>
+        <p class="notice">Choose <strong>Buy License</strong> from the MacroInterval menu or <a href="https://macrointerval-checkout.macrointerval-checkout.workers.dev/">visit the hosted checkout</a> with your installation ID.</p>
       </div>
-      <div class="download-actions"><a class="button" href="https://github.com/WeAreTheArtMakers/macrointerval/releases/download/v2.0.1-preview/MacroInterval-2.0.1-macOS-preview.zip">Download demo ZIP <span aria-hidden="true">↓</span></a><a href="https://github.com/WeAreTheArtMakers/macrointerval/releases/tag/v2.0.1-preview">Release notes and checksum</a></div>
+      <div class="download-actions"><a class="button" href="https://github.com/WeAreTheArtMakers/macrointerval/releases/download/v2.0.2-preview/MacroInterval-2.0.2-macOS-preview.zip">Download demo ZIP <span aria-hidden="true">↓</span></a><a href="https://github.com/WeAreTheArtMakers/macrointerval/releases/tag/v2.0.2-preview">Release notes and checksum</a></div>
     </section>
   </main>
   <footer class="wrap footer"><span>MacroInterval by We Are The Art Makers</span><a href="https://github.com/WeAreTheArtMakers/macrointerval/issues">Report an issue</a></footer>

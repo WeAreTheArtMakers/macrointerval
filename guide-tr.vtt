@@ -8,107 +8,130 @@ tuşları, aradaki beklemelerle birlikte
 kaydeder. Demoyu indirmeyi, denemeyi ve tam
 sürümü açmayı görelim.
 
-00:00:11.885 --> 00:00:18.200 line:95%
-GitHub’da 2.0.1 önizlemesini aç. Assets
+00:00:11.915 --> 00:00:18.470 line:95%
+GitHub’da 2.0.2 önizlemesini aç. Assets
 altında MacroInterval macOS preview ZIP
 
-00:00:18.200 --> 00:00:23.156 line:95%
+00:00:18.470 --> 00:00:23.615 line:95%
 dosyasını seç. Aynı indirme Apple silicon ve
 Intel’de çalışır.
 
-00:00:23.436 --> 00:00:28.172 line:95%
+00:00:23.895 --> 00:00:28.631 line:95%
 ZIP’i doğrulamak için ayrı sağlama dosyasını
 kullan. GitHub’ın kaynak arşivleri bu sayfada
 
-00:00:28.172 --> 00:00:29.751 line:95%
+00:00:28.631 --> 00:00:30.209 line:95%
 web sitesi dosyalarını içerir.
 
-00:00:30.851 --> 00:00:36.952 line:95%
+00:00:31.339 --> 00:00:38.767 line:95%
 ZIP’i aç, MacroInterval’ı Uygulamalar’a taşı
-ve aç. Ödeme yapmadan önce Lisans panelinin
+ve aç. Kurulum kimliği Lisans panelinde yer
 
-00:00:36.952 --> 00:00:38.478 line:95%
-açıldığını kontrol et.
+00:00:38.767 --> 00:00:39.189 line:95%
+alır.
 
-00:00:38.758 --> 00:00:43.806 line:95%
-Apple noter onayı olmadığı için macOS
-önizlemeyi engelleyebilir. Doğruladığın
+00:00:39.469 --> 00:00:45.554 line:95%
+macOS önizlemeyi engellerse resmî ZIP’i
+sağlama dosyasıyla doğrula. macOS 13 ve
 
-00:00:43.806 --> 00:00:49.509 line:95%
-indirmeye güveniyorsan Apple’ın Gizlilik ve
-Güvenlik rehberini izle. Engel devam ederse
+00:00:45.554 --> 00:00:51.484 line:95%
+sonrasında Sentinel’i aç. Doğrulanmış
+MacroInterval uygulamasını Unquarantine
 
-00:00:49.509 --> 00:00:50.296 line:95%
-ödeme yapma.
+00:00:51.484 --> 00:00:54.719 line:95%
+alanına sürükle, sonra Uygulamalar’dan aç.
 
-00:00:51.396 --> 00:00:55.993 line:95%
+00:00:55.849 --> 00:01:00.446 line:95%
 Permissions düğmesi gereken izinleri gösterir.
 Kayıt için Giriş İzleme, oynatma için
 
-00:00:55.993 --> 00:00:57.361 line:95%
+00:01:00.446 --> 00:01:01.814 line:95%
 Erişilebilirlik izni ver.
 
-00:00:57.641 --> 00:01:04.907 line:95%
+00:01:02.094 --> 00:01:09.360 line:95%
 Birkaç hareket kaydet, durdur ve oynat. 1×
 hızda üç saniyelik ara yine üç saniye sürer.
 
-00:01:04.907 --> 00:01:08.832 line:95%
+00:01:09.360 --> 00:01:13.285 line:95%
 Shift, Command ve Esc oynatmayı hemen
 durdurur.
 
-00:01:09.932 --> 00:01:15.774 line:95%
+00:01:14.415 --> 00:01:20.257 line:95%
 Her iki sürümde de hız, geri sayım, tekrar
 arası bekleme ve yerel kayıt var. Ücretsiz
 
-00:01:15.774 --> 00:01:19.830 line:95%
+00:01:20.257 --> 00:01:24.313 line:95%
 demo 60 saniyeye kadar kaydeder ve en fazla üç
 tur oynatır.
 
-00:01:20.110 --> 00:01:25.356 line:95%
+00:01:24.593 --> 00:01:29.839 line:95%
 Tam sürüm daha uzun kayıtlar, daha yüksek
 tekrar sayıları ve kesintisiz döngü ekler.
 
-00:01:26.456 --> 00:01:31.367 line:95%
-MacroInterval menüsünde Buy License’ı seç.
-Ödeme sayfası kurulum kimliğinle açılır.
+00:01:30.969 --> 00:01:37.402 line:95%
+MacroInterval menüsünden Buy License’ı seç.
+Ödeme sayfası kurulum kimliğini getirir. Ağını
 
-00:01:31.367 --> 00:01:34.385 line:95%
-Lisans panelindeki kimlikle eşleştiğini
-kontrol et.
+00:01:37.402 --> 00:01:42.619 line:95%
+ve cüzdanındaki tokenı seç. Tutar, bir ABD
+dolarının güncel karşılığıdır.
 
-00:01:34.665 --> 00:01:40.650 line:95%
-Pay with browser wallet’a tıkla. Base Mainnet
-üzerinde 1 USDC’yi ve Base’de ETH ile ödenen
+00:01:42.899 --> 00:01:48.173 line:95%
+BNB Smart Chain’de BNB, Polygon’da POL,
+Avalanche’ta AVAX veya Monad’da MON
 
-00:01:40.650 --> 00:01:45.638 line:95%
-ağ ücretini kontrol et. İşlemin kurulumuna
-bağlanması için bu sayfadan öde.
+00:01:48.173 --> 00:01:53.868 line:95%
+kullanabilirsin. Pay with browser wallet’a
+tıkla ve onaylamadan önce tutarı ve ağ
 
-00:01:46.738 --> 00:01:51.817 line:95%
-Base işlemi kesinleştirirken sayfa işlemini
-kontrol eder. Tarayıcıyı kapattıysan ödeme
+00:01:53.868 --> 00:01:55.274 line:95%
+ücretini kontrol et.
 
-00:01:51.817 --> 00:01:54.062 line:95%
-sayfasına dön ve I already paid’i seç.
+00:01:56.404 --> 00:02:01.979 line:95%
+Base ağındaki gas ücreti, Base’deki ETH ile
+ödenir. Base’deki ödeme Ethereum ana ağında
 
-00:01:54.342 --> 00:02:00.011 line:95%
-İlk kurulum kimliğini ve işlem kodunu gir,
-ardından ödemeyi kontrol et. İşlem bekliyorsa
+00:02:01.979 --> 00:02:05.504 line:95%
+yapılmaz. Diğer ağlar kendi gas para birimini
+kullanır.
 
-00:02:00.011 --> 00:02:02.781 line:95%
-kodu saklayıp daha sonra tekrar kontrol et.
+00:02:05.784 --> 00:02:13.319 line:95%
+Bu salt okunur USDC örneğinde Base ücreti,
+Ethereum veri ücreti dahil yaklaşık 0,0006
 
-00:02:03.881 --> 00:02:09.614 line:95%
+00:02:13.319 --> 00:02:21.386 line:95%
+dolardı. Aynı tür transfer Ethereum ana ağında
+yaklaşık 1,5 sentti. Güncel tahmini cüzdanın
+
+00:02:21.386 --> 00:02:22.184 line:95%
+gösterir.
+
+00:02:23.314 --> 00:02:28.569 line:95%
+Ödeme sayfası seçtiğin ağ işlemi
+kesinleştirene kadar işlemi takip eder.
+
+00:02:28.569 --> 00:02:32.364 line:95%
+Sayfayı kapatırsan geri dön ve I already
+paid’i seç.
+
+00:02:32.644 --> 00:02:39.175 line:95%
+Ödemeyi yaptığın ağı seç. Aynı kurulum
+kimliğini ve işlem kodunu gir, ardından Check
+
+00:02:39.175 --> 00:02:40.419 line:95%
+payment’a tıkla.
+
+00:02:41.549 --> 00:02:47.282 line:95%
 Doğrulamadan sonra Open MacroInterval’a tıkla.
 Bağlantı uygulamayı açmazsa kodu kopyalayıp
 
-00:02:09.614 --> 00:02:11.972 line:95%
+00:02:47.282 --> 00:02:49.640 line:95%
 uygulamanın Lisans paneline yapıştır.
 
-00:02:12.252 --> 00:02:17.999 line:95%
+00:02:49.920 --> 00:02:55.667 line:95%
 License active yazısını kontrol et. Tam sürüm
 bu kurulumda açılır ve kaydettiğin makrolar
 
-00:02:17.999 --> 00:02:21.422 line:95%
+00:02:55.667 --> 00:02:59.090 line:95%
 Mac’inde kalır. Şimdi bir rutin seç ve yeniden
 oynat.
