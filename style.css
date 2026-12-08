@@ -22,18 +22,36 @@ a:focus-visible { outline: 2px solid var(--mint); outline-offset: 4px; }
 .nav nav a, .footer a { text-decoration: none; }
 .nav nav a:hover, .footer a:hover { color: var(--mint); }
 .hero { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: clamp(32px, 5vw, 74px); padding: clamp(54px, 8vw, 104px) 0; }
-h1, h2, p, figure { margin: 0; }
+h1, h2, h3, p, figure { margin: 0; }
 h1 { max-width: 12em; font-size: clamp(40px, 6vw, 72px); line-height: .99; letter-spacing: -.065em; }
 .intro > p { max-width: 32rem; font-size: clamp(17px, 2.1vw, 21px); line-height: 1.55; margin: 24px 0; color: var(--sub); }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 14px; background: var(--mint); color: #10241a; border-radius: 10px; padding: 13px 18px; font-weight: 720; text-decoration: none; white-space: nowrap; }
 .button:hover { background: #c5f9d6; }
+.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.button-secondary { background: transparent; color: var(--ink); border: 1px solid var(--line); }
+.button-secondary:hover { background: var(--panel); color: var(--mint); }
+.button-secondary span { font-size: 12px; color: var(--mint); }
 .intro .platform { margin: 14px 0 0; font-size: 13px; }
 .preview { padding: clamp(10px, 2vw, 18px); background: linear-gradient(145deg, #284136, #192922); border: 1px solid var(--line); border-radius: 22px; }
 .preview img { width: 100%; height: auto; display: block; border-radius: 12px; border: 1px solid #425e4d; }
 .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-bottom: 60px; }
 .features article { padding: 24px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; }
 .features h2 { font-size: 19px; margin: 0 0 8px; }
-.features p, .download p { color: var(--sub); line-height: 1.58; }
+.features p, .download p, .section-heading p { color: var(--sub); line-height: 1.58; }
+.tour, .editions { margin-bottom: clamp(48px, 7vw, 92px); }
+.section-heading { margin-bottom: 22px; }
+.section-heading h2 { margin-bottom: 10px; font-size: clamp(30px, 4.6vw, 52px); line-height: 1.05; letter-spacing: -.047em; }
+.section-heading p { max-width: 42rem; }
+.tour-player { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #091612; border: 1px solid var(--line); border-radius: 18px; }
+.edition-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.edition { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: clamp(20px, 3vw, 32px); }
+.edition-full { background: #1b382c; border-color: #5e9178; }
+.edition h3 { font-size: 17px; font-weight: 650; }
+.edition-price { margin-top: 8px; color: var(--mint); font-size: clamp(28px, 4vw, 40px); font-weight: 720; letter-spacing: -.045em; }
+.edition-price small { display: inline-block; margin-left: 5px; color: var(--sub); font-size: 14px; font-weight: 500; letter-spacing: normal; }
+.edition ul { margin: 18px 0 0; padding-left: 19px; line-height: 1.7; }
+.edition li::marker { color: var(--mint); }
+.edition-detail { max-width: 32rem; margin-top: 14px; color: var(--sub); font-size: 14px; line-height: 1.5; }
 .download { display: flex; align-items: center; justify-content: space-between; gap: 22px; padding: 26px 0 44px; border-top: 1px solid var(--line); }
 .download h2 { margin-bottom: 8px; font-size: 30px; letter-spacing: -.03em; }
 .download .notice { margin: 10px 0 0; font-size: 14px; max-width: 38rem; }
@@ -44,9 +62,14 @@ h1 { max-width: 12em; font-size: clamp(40px, 6vw, 72px); line-height: .99; lette
   .features { grid-template-columns: 1fr; gap: 12px; margin-bottom: 40px; }
   .download { display: grid; justify-items: start; }
 }
+@media (max-width: 570px) {
+  .edition-grid { grid-template-columns: 1fr; gap: 12px; }
+}
 @media (max-width: 400px) {
   .wrap { width: calc(100% - 32px); }
   .nav { gap: 8px; }
-  .nav nav { gap: 11px; }
+  .nav nav { gap: 8px; font-size: 13px; }
+  .brand { gap: 5px; font-size: 15px; }
+  .brand img { width: 32px; height: 32px; }
 }
 @media (prefers-reduced-motion: reduce) { :root { scroll-behavior: auto; } }
